@@ -49,7 +49,9 @@ cd Sunset && docker compose up -d
 docker network connect sunrise-network uptime-kuma
 ```
 
-#### 4. Verify Network Setup
+### Check network
+
+#### 1. Verify Network Setup
 ```bash
 # List all networks
 docker network ls
@@ -61,7 +63,7 @@ docker network inspect sunrise-network
 docker network inspect sunrise-network | grep -A 10 "Containers"
 ```
 
-#### 5. Test Container Communication
+#### 2. Test Container Communication
 ```bash
 # Test Sunrise → Observatory
 docker exec osu-sunrise-sunrise-1 ping observatory-observatory-1
@@ -76,7 +78,7 @@ docker exec osu-sunrise-sunrise-1 ping redis
 docker exec osu-sunset-next-frontend-1 ping osu-sunrise-sunrise-1
 ```
 
-#### 6. Test Service Endpoints
+#### 3. Test Service Endpoints
 ```bash
 # Test Observatory API from Sunrise container
 docker exec osu-sunrise-sunrise-1 curl -I http://observatory-observatory-1:3333
@@ -88,7 +90,7 @@ docker exec osu-sunrise-sunrise-1 curl -I http://mysql-sunrise-db-1:3306
 docker exec osu-sunrise-sunrise-1 redis-cli -h redis ping
 ```
 
-#### 7. Check Container Logs for Connection Issues
+#### 4. Check Container Logs for Connection Issues
 ```bash
 # Check Sunrise logs for Observatory connection
 docker logs osu-sunrise-sunrise-1 | grep -i "observatory"
