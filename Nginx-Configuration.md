@@ -1,5 +1,3 @@
-## Nginx Configuration
-
 ### Download Config
 Use our [nginx-example.conf](https://github.com/SunriseCommunity/Observatory/blob/master/nginx-example.conf)
 
