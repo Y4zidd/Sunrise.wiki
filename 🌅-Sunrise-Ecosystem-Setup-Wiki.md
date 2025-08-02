@@ -1,5 +1,3 @@
-# 🌅 Sunrise Ecosystem Setup Wiki
-
 ## What's Missing in Original README?
 
 The original README files for Observatory, Sunrise, and Sunset only cover basic Docker setup. They don't include:
