@@ -49,7 +49,7 @@ cd Sunset && docker compose up -d
 docker network connect sunrise-network uptime-kuma
 ```
 
-### Check network
+### Check Connectivity
 
 #### 1. Verify Network Setup
 ```bash
@@ -67,12 +67,6 @@ docker network inspect sunrise-network | grep -A 10 "Containers"
 ```bash
 # Test Sunrise → Observatory
 docker exec osu-sunrise-sunrise-1 ping observatory-observatory-1
-
-# Test Sunrise → MySQL
-docker exec osu-sunrise-sunrise-1 ping mysql-sunrise-db-1
-
-# Test Sunrise → Redis
-docker exec osu-sunrise-sunrise-1 ping redis
 
 # Test Sunset → Sunrise
 docker exec osu-sunset-next-frontend-1 ping osu-sunrise-sunrise-1
@@ -100,6 +94,11 @@ docker logs osu-sunrise-sunrise-1 | grep -i "database"
 
 # Check Observatory logs
 docker logs observatory-observatory-1 | grep -i "error"
+```
+
+#### 5. Container Status Check
+```bash
+docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Networks}}"
 ```
 
 ### Port Mapping Strategy
