@@ -21,8 +21,8 @@ This wiki provides complete setup for:
 
 ## 📋 Table of Contents
 
-1. [Prerequisites](https://github.com/Y4zidd/Sunrise/wiki/Docker-Setup)
-2. [Docker Network Setup](##-docker-network-setup)
+1. [Prerequisites](##-Prerequisites)
+2. [Docker Network Setup](https://github.com/Y4zidd/Sunrise/wiki/Docker-Setup)
 3. [Nginx Configuration](##-nginx-configuration)
 4. [Service Setup](##-service-setup)
 5. [Network Topology](##-network-topology)
