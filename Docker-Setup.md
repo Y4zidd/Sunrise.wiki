@@ -14,7 +14,9 @@ networks:
 #### Sunset/docker-compose.yml
 ```yaml
 networks:
-  - sunrise-network
+  default:
+    external: true
+    name: sunrise-network
 ```
 
 #### Sunrise/docker-compose.yml
