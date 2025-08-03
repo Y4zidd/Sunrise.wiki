@@ -21,8 +21,10 @@ networks:
 
 #### Sunrise/docker-compose.yml
 ```yaml
-# No network definition - uses default
-# But containers can still communicate via host networking
+networks:
+  default:
+    external: true
+    name: sunrise-network
 ```
 
 ### Step-by-Step Setup
