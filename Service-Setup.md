@@ -21,5 +21,4 @@
 #### Sunset/.env.local
 ```bash
 NEXT_PUBLIC_SERVER_DOMAIN=yourdomain.com
-NEXT_PUBLIC_UPTIME_URL=https://uptime.yourdomain.com/status/sunrise
 ```
